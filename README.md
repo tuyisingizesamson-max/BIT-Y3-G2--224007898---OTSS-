@@ -86,4 +86,17 @@ After setup, verify each manually in a browser:
 - `public` - browser entry points, assets and JSON endpoint
 - `database` - schema, seed note and administrator setup script
 - ##### TEST CASES OF PASSED PATH ANF FAILED PATH #####
-- 
+- <img width="720" height="470" alt="Screenshot 2026-11-25 173224" src="https://github.com/user-attachments/assets/d4d15b6c-34d1-4cb0-b388-acdd3053da25" />
+
+<img width="842" height="390" alt="Screenshot 2026-11-25 175105" src="https://github.com/user-attachments/assets/719a4f3b-0395-4fb5-a8e2-f8521c2f986f" />
+
+<img width="938" height="408" alt="Screenshot 2026-11-24 220232" src="https://github.com/user-attachments/assets/df99ec9b-f897-430e-8dd1-03b8ca7042c0" />
+
+<img width="915" height="339" alt="Screenshot 2026-11-24 220417" src="https://github.com/user-attachments/assets/fb2f8849-7207-408b-82fa-2e74ad931c60" />
+
+<img width="939" height="407" alt="Screenshot 2026-11-24 220319" src="https://github.com/user-attachments/assets/55b195ac-473f-4b53-86ab-8204700456af" />
+
+
+
+
+
