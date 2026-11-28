@@ -20,9 +20,11 @@ A PHP and MySQL application for customer garment requests, tailor assignments, m
    C:\xampp\php\php.exe tools\create_admin.php admin admin@example.test
    ```
 
-   Enter an administrator password of at least 12 characters with uppercase and lowercase letters, a number and a symbol. Do not use the example email for a real deployment.
-6. Open `http://localhost/OnlineTailoringServiceSystem/public/`.
-7. Customers can self-register. Administrators create tailor accounts from **Users**.
+   Enter an administrator password of at least 10 characters with uppercase and lowercase letters, a number and a symbol. 
+   administrator password: Admin@12345!
+ 
+7. Open `http://localhost/OnlineTailoringServiceSystem/public/`.
+8. Customers can self-register. Administrators create tailor accounts from **Users**.
 
 `database/seed.sql` intentionally contains no hard-coded demo accounts or passwords. The CLI script creates a password hash at setup time.
 
