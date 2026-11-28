@@ -85,3 +85,5 @@ After setup, verify each manually in a browser:
 - `app/Views/layouts` - shared page shell
 - `public` - browser entry points, assets and JSON endpoint
 - `database` - schema, seed note and administrator setup script
+- ##### TEST CASES OF PASSED PATH ANF FAILED PATH #####
+- 
