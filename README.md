@@ -20,7 +20,7 @@ A PHP and MySQL application for customer garment requests, tailor assignments, m
    C:\xampp\php\php.exe tools\create_admin.php admin admin@example.test
    ```
 
-   Enter an administrator password of at least 10 characters with uppercase and lowercase letters, a number and a symbol. 
+   Enter an administrator password of at least 12 characters with uppercase and lowercase letters, a number and a symbol. 
    administrator password: Admin@12345!
  
 7. Open `http://localhost/OnlineTailoringServiceSystem/public/`.
